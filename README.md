@@ -5,7 +5,7 @@
 <div align="center">
   <h1>Hi there 👋, I'm Atul Singh</h1>
   
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=2196F3&center=true&vCenter=true&width=500&lines=CSE+undergrad+@CU;Ex-Student+Intern+@+SST(YIIC2.o);Continuous+Learner;Problem+Solver" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=2196F3&center=true&vCenter=true&width=500&lines=CSE+undergrad+@CU;Ex-Student+Intern+@+SST(YIIC+2.0);Cloud+%26+AI+Enthusiast;Problem+Solver" alt="Typing SVG" />
 </div>
 
 <br/>
@@ -15,10 +15,10 @@
 <br/>
 
 ### 👨‍💻 About Me
-- 🎓 **Current Status:** B.E. Computer Science Engineering student at Chandigarh University.
-- 🚀 **Experience:** Ex-Student Intern at Scaler School of Technology (YIIC 2.0), where I collaborated in a fast-paced environment.
-- 🧠 **Current Focus:** Deep-diving into the low-level architecture and memory management of C programming.
-- 🤝 **Community:** Connecting with like-minded individuals to expand my knowledge, tackle hackathons, and explore open-source.
+- 🎓 **Education:** B.E. Computer Science & Engineering student at Chandigarh University.
+- 🚀 **Experience:** Ex-Student Intern at Scaler School of Technology (YIIC 2.0).
+- 🧠 **Current Focus:** Moving from C & Java foundations into Data Structures & Algorithms, Google Cloud, and applied AI.
+- 🤝 **Community:** Active in campus tech communities, hackathons, and organizing technical events & workshops.
 
 <br/>
 
@@ -28,7 +28,7 @@
   <p><b>✨ Frontend</b></p>
   <p>
     <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />&nbsp;&nbsp;&nbsp;
-    <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS" />&nbsp;&nbsp;&nbsp;
+    <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css&logoColor=white" alt="CSS" />&nbsp;&nbsp;&nbsp;
     <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML" />
   </p>
   
@@ -39,7 +39,7 @@
     <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />&nbsp;&nbsp;&nbsp;
     <img src="https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white" alt="Flask" />&nbsp;&nbsp;&nbsp;
     <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=java&logoColor=white" alt="Java" />&nbsp;&nbsp;&nbsp;
-    <img src="https://img.shields.io/badge/-00599C?style=for-the-badge&logo=c&logoColor=white" alt="C Programming" />
+    <img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white" alt="C Programming" />
   </p>
   
   <br/>
@@ -54,11 +54,11 @@
 <br/>
 
 <div align="center">
-  <h3>📈 Contribution Activity</h3>
+  <h3>🏆 HackerRank Badges</h3>
   <br/>
-  
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=atul-2710&bg_color=transparent&color=2196F3&line=2196F3&point=2196F3&area=true&hide_border=true" alt="Activity Graph" width="100%" />
-
+  <a href="https://www.hackerrank.com/profile/atul_2710">
+    <img src="https://hackerrank-badges.vercel.app/atul_2710" alt="Atul Singh's HackerRank Badges" />
+  </a>
 </div>
 
 <br/>
@@ -81,8 +81,11 @@
   <a href="https://www.linkedin.com/in/atul-singh2710">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
-  <a href="https://www.hackerrank.com/atul_2710">
+  <a href="https://www.hackerrank.com/profile/atul_2710">
     <img src="https://img.shields.io/badge/HackerRank-2EC866?style=for-the-badge&logo=hackerrank&logoColor=white" alt="HackerRank" />
+  </a>
+  <a href="https://www.credly.com/users/atul-singh2710">
+    <img src="https://img.shields.io/badge/Credly-FF6B00?style=for-the-badge&logo=credly&logoColor=white" alt="Credly" />
   </a>
   <a href="mailto:atulofficialx@gmail.com">
     <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
