@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="320" viewBox="0 0 1000 320" role="img" aria-labelledby="title desc">
+  <title id="title">Atul Singh — Computer Science Undergraduate</title>
+  <desc id="desc">Dark navy developer portfolio banner with animated orbital rings and cyan accents.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0b1220"/><stop offset="1" stop-color="#152844"/></linearGradient>
+    <linearGradient id="accent"><stop stop-color="#60a5fa"/><stop offset=".55" stop-color="#67e8f9"/><stop offset="1" stop-color="#a78bfa"/></linearGradient>
+    <radialGradient id="halo"><stop stop-color="#38bdf8" stop-opacity=".17"/><stop offset="1" stop-color="#38bdf8" stop-opacity="0"/></radialGradient>
+    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="#94a3b8" stroke-opacity=".08"/></pattern>
+    <clipPath id="clip"><rect x="1" y="1" width="998" height="318" rx="22"/></clipPath>
+    <style>
+      .orbit { transform-origin: 820px 158px; animation: spin 22s linear infinite; }
+      .orbit2 { transform-origin: 820px 158px; animation: spin 32s linear infinite reverse; }
+      .pulse { animation: pulse 3s ease-in-out infinite; }
+      .sweep { animation: sweep 5s ease-in-out infinite; }
+      @keyframes spin { to { transform: rotate(360deg); } }
+      @keyframes pulse { 0%,100% {opacity:.45} 50% {opacity:1} }
+      @keyframes sweep { 0%,100% {transform:translateX(0);opacity:.45} 50% {transform:translateX(210px);opacity:1} }
+      @media (prefers-reduced-motion: reduce) { .orbit,.orbit2,.pulse,.sweep { animation:none; } }
+    </style>
+  </defs>
+  <g clip-path="url(#clip)">
+    <rect width="1000" height="320" fill="url(#bg)"/>
+    <rect width="1000" height="320" fill="url(#grid)"/>
+    <ellipse cx="820" cy="158" rx="250" ry="240" fill="url(#halo)"/>
+    <path d="M0 282H1000" stroke="#334155" stroke-opacity=".8"/>
+    <path d="M0 0H1000" stroke="url(#accent)" stroke-width="5"/>
+    <g font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="14" letter-spacing="2.4">
+      <circle cx="61" cy="53" r="5" fill="#67e8f9" class="pulse"/>
+      <text x="76" y="58" fill="#a5d8f5">DEVELOPER PROFILE / 01</text>
+      <text x="57" y="305" fill="#94a3b8" font-size="12" letter-spacing="1.4">LEARN. BUILD. ITERATE.</text>
+      <text x="944" y="305" fill="#94a3b8" text-anchor="end" font-size="12" letter-spacing="1.2">@ATUL-2710</text>
+    </g>
+    <g font-family="Inter,Segoe UI,Arial,sans-serif">
+      <text x="54" y="137" font-size="76" font-weight="750" fill="#f1f5f9" letter-spacing="-2">Atul Singh<tspan fill="#67e8f9">.</tspan></text>
+      <text x="58" y="181" font-size="24" font-weight="600" fill="#cbd5e1">Computer Science Undergraduate</text>
+      <text x="58" y="214" font-size="18" fill="#94a3b8">AI &amp; ML  /  Cloud  /  Software Development</text>
+    </g>
+    <rect x="58" y="243" width="318" height="3" rx="1.5" fill="#334155"/>
+    <rect x="58" y="243" width="106" height="3" rx="1.5" fill="url(#accent)" class="sweep"/>
+    <g fill="none">
+      <circle cx="820" cy="158" r="107" stroke="#334155"/>
+      <circle cx="820" cy="158" r="85" stroke="#64748b" stroke-opacity=".35" stroke-dasharray="3 8"/>
+      <circle cx="820" cy="158" r="65" stroke="#67e8f9" stroke-opacity=".22"/>
+      <g class="orbit"><path d="M713 158 A107 107 0 0 1 820 51" stroke="#60a5fa" stroke-width="2.5" stroke-linecap="round"/><circle cx="820" cy="51" r="4.5" fill="#67e8f9"/><circle cx="927" cy="158" r="3" fill="#60a5fa"/></g>
+      <g class="orbit2"><path d="M820 243 A85 85 0 0 1 735 158" stroke="#a78bfa" stroke-width="2" stroke-linecap="round"/><circle cx="735" cy="158" r="4" fill="#a78bfa"/></g>
+      <rect x="774" y="112" width="92" height="92" rx="23" fill="#0f1b2c" stroke="#426380"/>
+    </g>
+    <text x="820" y="174" text-anchor="middle" font-size="40" font-weight="700" font-family="ui-monospace,Consolas,monospace" fill="#a5f3fc">&lt;/&gt;</text>
+  </g>
+  <rect x="1" y="1" width="998" height="318" rx="22" fill="none" stroke="#334155"/>
+</svg>
