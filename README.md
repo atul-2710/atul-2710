@@ -1,83 +1,104 @@
-<!-- Profile README • atul-2710/atul-2710 -->
 <div align="center">
-  <img src="./assets/hero.svg" width="100%" alt="Atul Singh — Computer Science Undergraduate | AI, Cloud and Software Development" />
-  <br />
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=500&amp;size=19&amp;duration=3000&amp;pause=1100&amp;color=67E8F9&amp;center=true&amp;vCenter=true&amp;width=660&amp;height=46&amp;lines=Building+projects+that+solve+real+problems;Exploring+AI%2C+ML+and+Cloud;Learning+C%2B%2B+and+Data+Structures;Always+curious.+Always+building." />
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=500&amp;size=19&amp;duration=3000&amp;pause=1100&amp;color=0969DA&amp;center=true&amp;vCenter=true&amp;width=660&amp;height=46&amp;lines=Building+projects+that+solve+real+problems;Exploring+AI%2C+ML+and+Cloud;Learning+C%2B%2B+and+Data+Structures;Always+curious.+Always+building." alt="Building projects, exploring AI and cloud, learning C++ and DSA" />
-  </picture>
-  <br />
-  <a href="https://www.linkedin.com/in/atul-singh2710"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn" /></a>
-  <a href="https://www.hackerrank.com/profile/atul_2710"><img src="https://img.shields.io/badge/HackerRank-168345?style=flat-square&amp;logo=hackerrank&amp;logoColor=white" alt="HackerRank" /></a>
-  <a href="https://www.credly.com/users/atul-singh2710"><img src="https://img.shields.io/badge/Credly-D95116?style=flat-square&amp;logo=credly&amp;logoColor=white" alt="Credly" /></a>
-  <a href="mailto:atulofficialx@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=flat-square&amp;logo=gmail&amp;logoColor=white" alt="Email" /></a>
+  <img src="Banner.png" alt="Atul Singh Profile Banner" width="100%" />
 </div>
 
-## 01 / About me
+<div align="center">
+  <h1>Hi there 👋, I'm Atul Singh</h1>
+  
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=2196F3&center=true&vCenter=true&width=500&lines=CSE+undergrad+@CU;Ex-Student+Intern+@+SST(YIIC+2.0);Cloud+%26+AI+Enthusiast;Problem+Solver" alt="Typing SVG" />
+</div>
 
-I'm a **Computer Science & Engineering undergraduate at Chandigarh University**, interested in building practical software and exploring how AI, cloud technologies and connected systems can solve real-world problems.
+<br/>
 
-- **Experience:** Former student intern at Scaler School of Technology (YIIC 2.0).
-- **Leadership:** Secretary, Terabyte Departmental Society — organizing technical events, workshops and student initiatives.
-- **Current focus:** C++, Data Structures & Algorithms, and applied Machine Learning.
-- **Interests:** Software engineering, cloud, AI and hackathons.
+> **"Driven by curiosity and a relentless pursuit of excellence."**
 
-> Driven by curiosity and a relentless pursuit of excellence.
+<br/>
 
-## 02 / Technology & tools
+### 👨‍💻 About Me
+
+- 🎓 **Education:** B.E. Computer Science & Engineering student at Chandigarh University.
+- 🚀 **Experience:** Ex-Student Intern at Scaler School of Technology (YIIC 2.0).
+- 🧠 **Current Focus:** Moving from C & Java foundations into C++, Data Structures & Algorithms, and Machine Learning.
+- 🤝 **Community:** Active in campus tech communities, hackathons, and organizing technical events & workshops.
+
+<br/>
 
 <div align="center">
-  <p><strong>Programming &amp; web foundations</strong></p>
+  <h3>🛠️ Tech Stack & Tools</h3>
+  
+  <p><b>✨ Frontend</b></p>
   <p>
-    <img src="https://img.shields.io/badge/C-334155?style=flat-square&amp;logo=c&amp;logoColor=A8B9CC" alt="C" />
-    <img src="https://img.shields.io/badge/Java-334155?style=flat-square&amp;logo=openjdk&amp;logoColor=F59E0B" alt="Java" />
-    <img src="https://img.shields.io/badge/Python-334155?style=flat-square&amp;logo=python&amp;logoColor=FFD43B" alt="Python" />
-    <img src="https://img.shields.io/badge/HTML5-334155?style=flat-square&amp;logo=html5&amp;logoColor=E34F26" alt="HTML5" />
-    <img src="https://img.shields.io/badge/CSS-334155?style=flat-square&amp;logo=css&amp;logoColor=67E8F9" alt="CSS" />
-    <img src="https://img.shields.io/badge/JavaScript-334155?style=flat-square&amp;logo=javascript&amp;logoColor=F7DF1E" alt="JavaScript" />
+    <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />&nbsp;&nbsp;&nbsp;
+    <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css&logoColor=white" alt="CSS" />&nbsp;&nbsp;&nbsp;
+    <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML" />
   </p>
-  <p><strong>Frameworks, ML &amp; deployment</strong></p>
+  
+  <br/>
+  
+  <p><b>⚙️ Languages & Backend</b></p>
   <p>
-    <img src="https://img.shields.io/badge/Flask-334155?style=flat-square&amp;logo=flask&amp;logoColor=white" alt="Flask" />
-    <img src="https://img.shields.io/badge/scikit--learn-334155?style=flat-square&amp;logo=scikitlearn&amp;logoColor=F7931E" alt="scikit-learn" />
-    <img src="https://img.shields.io/badge/Streamlit-334155?style=flat-square&amp;logo=streamlit&amp;logoColor=FF4B4B" alt="Streamlit" />
-    <img src="https://img.shields.io/badge/Render-334155?style=flat-square&amp;logo=render&amp;logoColor=46E3B7" alt="Render" />
-    <img src="https://img.shields.io/badge/Vercel-334155?style=flat-square&amp;logo=vercel&amp;logoColor=white" alt="Vercel" />
-    <img src="https://img.shields.io/badge/Git-334155?style=flat-square&amp;logo=git&amp;logoColor=F05032" alt="Git" />
-    <img src="https://img.shields.io/badge/GitHub-334155?style=flat-square&amp;logo=github&amp;logoColor=white" alt="GitHub" />
+    <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />&nbsp;&nbsp;&nbsp;
+    <img src="https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white" alt="Flask" />&nbsp;&nbsp;&nbsp;
+    <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />&nbsp;&nbsp;&nbsp;
+    <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++" />&nbsp;&nbsp;&nbsp;
+    <img src="https://img.shields.io/badge/-00599C?style=for-the-badge&logo=c&logoColor=white" alt="C Programming" />
   </p>
-  <p><strong>Currently learning</strong></p>
+
+  <br/>
+
+  <p><b>☁️ Frameworks & Deployment</b></p>
   <p>
-    <img src="https://img.shields.io/badge/C%2B%2B-0969DA?style=flat-square&amp;logo=cplusplus&amp;logoColor=white" alt="C++" />
-    <img src="https://img.shields.io/badge/Data%20Structures%20%26%20Algorithms-0969DA?style=flat-square" alt="Data Structures and Algorithms" />
-    <img src="https://img.shields.io/badge/Machine%20Learning-0969DA?style=flat-square" alt="Machine Learning" />
+    <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" alt="Streamlit" />&nbsp;&nbsp;&nbsp;
+    <img src="https://img.shields.io/badge/Render-46E3B7?style=for-the-badge&logo=render&logoColor=black" alt="Render" />&nbsp;&nbsp;&nbsp;
+    <img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Vercel" />
+  </p>
+  
+  <br/>
+  
+  <p><b>🧰 Tools & Version Control</b></p>
+  <p>
+    <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />&nbsp;&nbsp;&nbsp;
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
   </p>
 </div>
 
-## 03 / Coding journey
+<br/>
 
 <div align="center">
+  <h3>🏆 HackerRank Badges</h3>
+  <br/>
   <a href="https://www.hackerrank.com/profile/atul_2710">
-    <img src="https://hackerrank-badges.vercel.app/atul_2710" alt="My HackerRank badges" />
+    <img src="https://hackerrank-badges.vercel.app/atul_2710" alt="Atul Singh's HackerRank Badges" />
   </a>
 </div>
 
-## 04 / GitHub activity
+<br/>
 
 <div align="center">
+  <h3>🐍 GitHub Contribution</h3>
+  <br/>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/atul-2710/atul-2710/output/github-contribution-grid-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/atul-2710/atul-2710/output/github-contribution-grid-snake.svg" />
-    <img src="https://raw.githubusercontent.com/atul-2710/atul-2710/output/github-contribution-grid-snake.svg" width="100%" alt="Animated snake traversing my GitHub contribution calendar" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/atul-2710/atul-2710/output/github-contribution-grid-snake-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/atul-2710/atul-2710/output/github-contribution-grid-snake.svg">
+    <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/atul-2710/atul-2710/output/github-contribution-grid-snake.svg" width="100%">
   </picture>
-  <p><sub>A little progress every day adds up.</sub></p>
 </div>
 
----
+<br/>
 
 <div align="center">
-  <strong>Always learning. Always building.</strong><br />
-  <sub>Open to collaborating on meaningful projects and learning from fellow developers.</sub>
-  <br /><br />
-  <a href="https://www.linkedin.com/in/atul-singh2710">Let's connect</a> &nbsp;·&nbsp; <a href="https://github.com/atul-2710?tab=repositories">Explore my work</a>
+  <h3>🌐 Connect with Me</h3>
+  <br/>
+  <a href="https://www.linkedin.com/in/atul-singh2710">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="https://www.hackerrank.com/profile/atul_2710">
+    <img src="https://img.shields.io/badge/HackerRank-2EC866?style=for-the-badge&logo=hackerrank&logoColor=white" alt="HackerRank" />
+  </a>
+  <a href="https://www.credly.com/users/atul-singh2710">
+    <img src="https://img.shields.io/badge/Credly-FF6B00?style=for-the-badge&logo=credly&logoColor=white" alt="Credly" />
+  </a>
+  <a href="mailto:atulofficialx@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
+  </a>
 </div>
