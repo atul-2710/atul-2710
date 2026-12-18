@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="Banner.png" alt="LinkedIn Banner" width="100%" />
+  <img src="Banner.png" alt="Atul Singh Profile Banner" width="100%" />
 </div>
 
 <div align="center">
@@ -17,7 +17,7 @@
 ### 👨‍💻 About Me
 - 🎓 **Education:** B.E. Computer Science & Engineering student at Chandigarh University.
 - 🚀 **Experience:** Ex-Student Intern at Scaler School of Technology (YIIC 2.0).
-- 🧠 **Current Focus:** Moving from C & Java foundations into Data Structures & Algorithms, Google Cloud, and applied AI.
+- 🧠 **Current Focus:** Moving from C & Java foundations into C++, Data Structures & Algorithms, & Machine Learning.
 - 🤝 **Community:** Active in campus tech communities, hackathons, and organizing technical events & workshops.
 
 <br/>
@@ -34,12 +34,22 @@
   
   <br/>
   
-  <p><b>⚙️ Backend</b></p>
+  <p><b>⚙️ Languages & Backend</b></p>
   <p>
     <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />&nbsp;&nbsp;&nbsp;
     <img src="https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white" alt="Flask" />&nbsp;&nbsp;&nbsp;
-    <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=java&logoColor=white" alt="Java" />&nbsp;&nbsp;&nbsp;
+    <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />&nbsp;&nbsp;&nbsp;
+    <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++" />&nbsp;&nbsp;&nbsp;
     <img src="https://img.shields.io/badge/-00599C?style=for-the-badge&logo=c&logoColor=white" alt="C Programming" />
+  </p>
+
+  <br/>
+
+  <p><b>☁️ Frameworks & Deployment</b></p>
+  <p>
+    <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" alt="Streamlit" />&nbsp;&nbsp;&nbsp;
+    <img src="https://img.shields.io/badge/Render-46E3B7?style=for-the-badge&logo=render&logoColor=black" alt="Render" />&nbsp;&nbsp;&nbsp;
+    <img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Vercel" />
   </p>
   
   <br/>
