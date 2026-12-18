@@ -17,7 +17,7 @@
 ### 👨‍💻 About Me
 - 🎓 **Education:** B.E. Computer Science & Engineering student at Chandigarh University.
 - 🚀 **Experience:** Ex-Student Intern at Scaler School of Technology (YIIC 2.0).
-- 🧠 **Current Focus:** Moving from C & Java foundations into C++, Data Structures & Algorithms, & Machine Learning.
+- 🧠 **Current Focus:** Moving from C & Java foundations into C++, Data Structures & Algorithms, and Machine Learning.
 - 🤝 **Community:** Active in campus tech communities, hackathons, and organizing technical events & workshops.
 
 <br/>
